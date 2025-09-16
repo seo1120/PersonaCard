@@ -70,12 +70,12 @@ const BASE_PERSONAS = [
 // 3개의 팔레트(색상 변경 버튼으로 순환)
 const PALETTES: string[][] = [
   [
-    "from-amber-200 to-amber-100",
-    "from-green-200 to-green-100",
-    "from-purple-200 to-purple-100",
-    "from-sky-200 to-sky-100",
+    "from-pink-200 to-pink-100",
     "from-rose-200 to-rose-100",
-    "from-yellow-200 to-yellow-100",
+    "from-fuchsia-200 to-fuchsia-100",
+    "from-purple-200 to-purple-100",
+    "from-pink-300 to-pink-200",
+    "from-rose-300 to-rose-200",
   ],
   [
     "from-amber-300 to-amber-200",
